@@ -1,5 +1,5 @@
 <article>
-   <title>What is a SAN switch? How it works and compares to other newtwork switches</title>
+  <title>What is a SAN switch? How it works and compares to other network switches</title>
    
 
    <intro>A SAN switch (storage area network switch) is a device that connects servers and shared pools of storage devices and is dedicated to moving storage traffic.
@@ -17,7 +17,7 @@ SAN switches let administrators build vast high-speed storage networks that inte
    <subhead>How a SAN switch works</subhead>
    <para>SAN switches can be based on either the Ethernet or Fibre Channel (FC) protocol. Depending on SAN requirements, a SAN switch can be used as a standalone device or interconnected with other switches.</para>
    <para>A SAN switch is usually leveraged to build a simple SAN fabric in the standalone configuration. Multiple SAN switches might be required to build larger SAN fabrics. In either configuration, a SAN switch interconnects multiple host servers and storage resources to create a SAN.</para>
-   <para>To orchestrate the flow of traffic between servers and shared storage pools, a SAN switch first examines the data packet, specifically the packet header. It also determines the origin and destination of the devices that are sending and those intended to receive the packet. Finally, it sends the packet to the intended endpoint.</para>
+   <para>To direct traffic between servers and shared storage, a SAN switch examines addressing information in the header of each frame it receives. It uses that information to forward the frame to the appropriate destination. The details vary by protocol: Fibre Channel switches forward Fibre Channel frames, while Ethernet switches forward Ethernet frames.</para>
    <para>If the SAN switch is an FC switch, it creates a high-speed, dedicated network for data storage and retrieval. When the data is sent from a server to a storage device (or vice versa) in a SAN environment, it is encapsulated into Fibre Channel frames. These frames have a source and destination, which the switch examines before determining the best low-latency route to send the data packets in a lossless fashion.</para>
 <figure>
    <image src="https://www.techtarget.com/rms/onlineimages/storage-san_components-f.png" alt="Diagram of a SAN switch connecting servers to storage devices" />
@@ -80,7 +80,7 @@ SAN switches let administrators build vast high-speed storage networks that inte
    </entry>
    <entry>
    <name>Smart.</name>
-   <description>These partially managed switches fall somewhere between managed and unmanaged switches. They include basic management and security capabilities, along with features such as QoS or network segmentation. They can also support virtual local area networks (VLANs), something unmanaged switches don't provide. Smart switches offer a more affordable alternative to managed switches and can be useful for organizations that want to implement VLANs or Segmentation. They can also be used in conjunction with managed switches to extend a network to the edge.</description>
+   <description>These partially managed switches fall somewhere between managed and unmanaged switches. They include basic management and security capabilities, along with features such as QoS or network segmentation. They can also support virtual local area networks (VLANs), something unmanaged switches don't provide. Smart switches offer a more affordable alternative to managed switches and can be useful for organizations that want to implement VLANs or segmentation. They can also be used in conjunction with managed switches to extend a network to the edge.</description>
    </entry>   
    <entry>
    <name>Power over Ethernet.</name>
@@ -106,6 +106,6 @@ SAN switches let administrators build vast high-speed storage networks that inte
 <para>Another difference between the two types of switches relates to topology. Topology determines how SAN switches are connected in a switched fabric topology. That said, other topologies are also used to define how storage devices connect to servers within a SAN, including point-to-point, star, full mesh, ring and cascade. LAN switches most commonly use a bus or star topology.</para>
 </section>
 
-<outro> Compare storage area networks, network-attached storage and direct-attached storage. Examine the key differences between them and the factors to consider when choosing each type of system.</outro>
+<outro>Compare storage area networks, network-attached storage and direct-attached storage. Examine the key differences between them and the factors to consider when choosing each type of system.</outro>
 
 </article>
